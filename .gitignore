@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-electron/
+release/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# TypeScript
+*.tsbuildinfo
+
+# Electron
+out/
+
+# Config (may contain encrypted API keys)
+.vibepatent_config.json
+
+# Test coverage
+coverage/
+
+# Claude Code
+.claude/
+
+# Reference material (not source code)
+docs/
+patent_knowledge_base/
